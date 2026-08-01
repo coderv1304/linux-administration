@@ -1,0 +1,9 @@
+[Unit]
+Description=System Resource Monitor
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/linux-administration/monitor.sh
+StandardOutput=journal
+StandardError=journal
