@@ -1,51 +1,109 @@
 #!/usr/bin/env bash
+#
+# user-management.sh - Add / remove / list Linux users, with an audit log
+#
+# Usage:
+#   sudo ./user-management.sh add newuser
+#   sudo ./user-management.sh remove newuser
+#   ./user-management.sh list
+#
 set -euo pipefail
 
-# user-management.sh - Add, remove, or list Linux users
-# Usage: ./user-management.sh add <username>
-#        ./user-management.sh remove <username>
-#        ./user-management.sh list
+AUDIT_LOG_DIR="/var/log/user-management-sh"
+AUDIT_LOG="${AUDIT_LOG_DIR}/audit.log"
 
-usage() {
-  echo "Usage: $0 {add|remove|list} [username]"
-  exit 1
+audit() {
+    local action="$1" target="$2" result="$3"
+    local line
+    line="$(date '+%Y-%m-%d %H:%M:%S') | executor=$(whoami) | action=${action} | user=${target} | result=${result}"
+    if mkdir -p "${AUDIT_LOG_DIR}" 2>/dev/null && [ -w "${AUDIT_LOG_DIR}" ]; then
+        echo "${line}" >> "${AUDIT_LOG}"
+    else
+        echo "${line}" >> "/tmp/user-management-audit.log"
+    fi
 }
 
-[[ $# -lt 1 ]] && usage
+usage() {
+    cat <<EOF
+Usage: $(basename "$0") COMMAND [USERNAME]
 
-ACTION="$1"
+Commands:
+  add USERNAME      Create a new user (requires root)
+  remove USERNAME   Remove a user and their home directory (requires root)
+  list              List all regular (non-system) users
+EOF
+}
 
-case "$ACTION" in
-  add)
-    [[ $# -lt 2 ]] && { echo "Error: username required"; usage; }
-    USERNAME="$2"
-    if id "$USERNAME" >/dev/null 2>&1; then
-      echo "Error: user '$USERNAME' already exists"
-      exit 1
+require_root() {
+    if [[ "${EUID}" -ne 0 ]]; then
+        echo "Error: '$1' requires root privileges. Try: sudo $0 $*" >&2
+        exit 1
     fi
-    sudo useradd -m -s /bin/bash "$USERNAME"
-    echo "User '$USERNAME' created with home directory."
-    ;;
-  remove)
-    [[ $# -lt 2 ]] && { echo "Error: username required"; usage; }
-    USERNAME="$2"
-    if ! id "$USERNAME" >/dev/null 2>&1; then
-      echo "Error: user '$USERNAME' does not exist"
-      exit 1
+}
+
+cmd_add() {
+    local username="$1"
+    require_root "add"
+
+    if id "${username}" >/dev/null 2>&1; then
+        echo "User '${username}' already exists." >&2
+        audit "add" "${username}" "failed:already_exists"
+        exit 1
     fi
-    read -rp "Remove user '$USERNAME' and their home directory? [y/N] " CONFIRM
-    if [[ "$CONFIRM" =~ ^[Yy]$ ]]; then
-      sudo userdel -r "$USERNAME"
-      echo "User '$USERNAME' removed."
+
+    if useradd -m -s /bin/bash "${username}"; then
+        echo "User '${username}' created."
+        echo "Set a password with: passwd ${username}"
+        audit "add" "${username}" "success"
     else
-      echo "Cancelled."
+        audit "add" "${username}" "failed"
+        exit 1
     fi
-    ;;
-  list)
-    echo "Regular users (UID >= 1000):"
-    awk -F: '$3 >= 1000 && $3 < 65534 {print "  " $1 " (UID: " $3 ")"}' /etc/passwd
-    ;;
-  *)
-    usage
-    ;;
+}
+
+cmd_remove() {
+    local username="$1"
+    require_root "remove"
+
+    if ! id "${username}" >/dev/null 2>&1; then
+        echo "User '${username}' does not exist." >&2
+        audit "remove" "${username}" "failed:not_found"
+        exit 1
+    fi
+
+    if userdel -r "${username}" 2>/dev/null; then
+        echo "User '${username}' removed (including home directory)."
+        audit "remove" "${username}" "success"
+    else
+        audit "remove" "${username}" "failed"
+        exit 1
+    fi
+}
+
+cmd_list() {
+    echo "UID range 1000-59999 (regular, non-system users):"
+    awk -F: '($3>=1000 && $3<60000) { printf "  %-20s uid=%s home=%s shell=%s\n", $1, $3, $6, $7 }' /etc/passwd
+}
+
+[[ $# -lt 1 ]] && { usage; exit 1; }
+
+case "$1" in
+    add)
+        [[ $# -eq 2 ]] || { usage; exit 1; }
+        cmd_add "$2"
+        ;;
+    remove)
+        [[ $# -eq 2 ]] || { usage; exit 1; }
+        cmd_remove "$2"
+        ;;
+    list)
+        cmd_list
+        ;;
+    -h|--help)
+        usage
+        ;;
+    *)
+        usage
+        exit 1
+        ;;
 esac

@@ -1,9 +1,10 @@
 [Unit]
-Description=Run System Monitor every 5 minutes
+Description=Run monitor.sh every 5 minutes
 
 [Timer]
 OnBootSec=1min
 OnUnitActiveSec=5min
+AccuracySec=30sec
 
 [Install]
 WantedBy=timers.target
