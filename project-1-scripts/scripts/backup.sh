@@ -21,12 +21,11 @@ set -euo pipefail
 # ---------------------------------------------------------------------------
 # Defaults
 # ---------------------------------------------------------------------------
-RETENTION_DAYS=7
-SOURCE_DIR=""
-BACKUP_DIR=""
-LOG_DIR="/var/log/backup-sh"
-LOG_FILE="${LOG_DIR}/backup.log"
-TIMESTAMP="$(date +%Y%m%d-%H%M%S)"
+if [[ -f "$(dirname "$0")/../config/backup.conf" ]]; then
+    source "$(dirname "$0")/../config/backup.conf"
+else
+    echo "WARNING: config/backup.conf not found, using defaults"
+fi
 
 # ---------------------------------------------------------------------------
 # Logging helpers

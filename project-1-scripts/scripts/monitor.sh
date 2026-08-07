@@ -16,26 +16,11 @@ set -euo pipefail
 # ---------------------------------------------------------------------------
 # Defaults
 # ---------------------------------------------------------------------------
-CPU_THRESHOLD=80
-MEM_THRESHOLD=80
-DISK_THRESHOLD=85
-DISK_PATH="/"
-HISTORY_SIZE=20          # how many past readings to keep for anomaly detection
-ANOMALY_STDDEV_MULT=2    # flag as anomaly if reading is > N stddev from rolling mean
-
-PREFERRED_LOG_DIR="/var/log/monitor-sh"
-FALLBACK_LOG_DIR="/tmp/monitor-sh"
-
-# Resolve one writable log directory up front and use it for both the log
-# file and the history CSV, so they always agree on where data lives.
-if mkdir -p "${PREFERRED_LOG_DIR}" 2>/dev/null && [ -w "${PREFERRED_LOG_DIR}" ]; then
-    LOG_DIR="${PREFERRED_LOG_DIR}"
+if [[ -f "$(dirname "$0")/../config/monitor.conf" ]]; then
+    source "$(dirname "$0")/../config/monitor.conf"
 else
-    mkdir -p "${FALLBACK_LOG_DIR}" 2>/dev/null || true
-    LOG_DIR="${FALLBACK_LOG_DIR}"
+    echo "WARNING: config/monitor.conf not found, using defaults"
 fi
-LOG_FILE="${LOG_DIR}/monitor.log"
-HISTORY_FILE="${LOG_DIR}/history.csv"
 
 # ---------------------------------------------------------------------------
 # Logging
