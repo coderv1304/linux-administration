@@ -23,45 +23,96 @@ Cipher-Watch demonstrates a security-first DevOps lifecycle spanning local admin
 ---
 
 ## 📊 Architecture Overview
+
+
+
+```
+
 ┌─────────────────────────────────────────────────────────┐
-│              Cipher-Watch Platform Architecture          │
+
+│            Cipher-Watch Platform (Status)               │
+
 ├─────────────────────────────────────────────────────────┤
+
 │                                                         │
+
 │  ┌──────────────────────────────────────────────────┐  │
+
 │  │  Project 1: Linux Scripts (Complete ✅)          │  │
+
 │  │  ├─ Backup Service (AES-256)                     │  │
+
 │  │  ├─ Monitor Service (Anomaly Detection)          │  │
+
 │  │  └─ Admin Tools (User Mgmt, Log Rotation)        │  │
+
 │  └──────────────────────────────────────────────────┘  │
-│                           ↓                             │
+
+│           ↓                                             │
+
 │  ┌──────────────────────────────────────────────────┐  │
-│  │  Project 2: Docker (Complete ✅)                 │  │
-│  │  ├─ Backup Container (Non-root, UID 1000)        │  │
-│  │  ├─ Monitor Container (Health Checks, UID 1001)  │  │
+
+│  │  Project 2: Docker (Complete ✅ NEW!)            │  │
+
+│  │  ├─ Backup Container (Non-root, UID 1000)       │  │
+
+│  │  ├─ Monitor Container (Health Checks)            │  │
+
 │  │  └─ Docker Compose Orchestration                 │  │
+
 │  └──────────────────────────────────────────────────┘  │
-│                           ↓                             │
+
+│           ↓                                             │
+
 │  ┌──────────────────────────────────────────────────┐  │
-│  │  Project 3: Kubernetes (Coming October 📅)       │  │
+
+│  │  Project 3: Kubernetes (Coming October 📅)      │  │
+
 │  │  ├─ Deployments & StatefulSets                   │  │
+
+│  │  ├─ Services & Ingress                           │  │
+
 │  │  ├─ ConfigMaps & Secrets                         │  │
-│  │  └─ Ingress & Helm Charts                        │  │
+
+│  │  └─ HPA & RBAC                                   │  │
+
 │  └──────────────────────────────────────────────────┘  │
-│                           ↓                             │
+
+│           ↓                                             │
+
 │  ┌──────────────────────────────────────────────────┐  │
-│  │  Project 4: Terraform (Coming November 📅)       │  │
+
+│  │  Project 4: Terraform (Coming November 📅)      │  │
+
 │  │  ├─ AWS VPC & Networking                         │  │
-│  │  └─ Multi-Region EKS / RDS / S3                  │  │
+
+│  │  ├─ EC2 & EKS Clusters                           │  │
+
+│  │  ├─ RDS & S3 Storage                             │  │
+
+│  │  └─ Multi-Region Deployment                      │  │
+
 │  └──────────────────────────────────────────────────┘  │
-│                           ↓                             │
+
+│           ↓                                             │
+
 │  ┌──────────────────────────────────────────────────┐  │
-│  │  Projects 5-6: Go Tools (Coming December 📅)     │  │
+
+│  │  Projects 5-6: Go Tools (Coming December 📅)    │  │
+
 │  │  ├─ awslister (AWS Resource Management)          │  │
+
 │  │  └─ logmux (Log Aggregation)                     │  │
+
 │  └──────────────────────────────────────────────────┘  │
+
 │                                                         │
+
 └─────────────────────────────────────────────────────────┘
----
+
+```
+
+
 
 ## ✨ Project 2 Features (Docker Containerization)
 
