@@ -1,0 +1,86 @@
+ 
+services:
+  cipher-watch-backup:
+    build:
+      context: ./backup-image
+      dockerfile: Dockerfile
+    image: coderv1304/cipher-watch-backup:2.0.0
+    container_name: cipher-watch-backup
+    environment:
+      BACKUP_SOURCE: /data
+      BACKUP_DEST: /backups
+      ENCRYPTION_PASSWORD: ${ENCRYPTION_PASSWORD:-change-me}
+      RETENTION_DAYS: 30
+      VERBOSE: 'true'
+      TZ: Asia/Kolkata
+    volumes:
+      - ./data:/data:ro
+      - ./backups:/backups:rw
+      - ./logs/backup:/var/log/backup:rw
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+    restart: on-failure:5
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /run
+    networks:
+      - cipher-watch-network
+    entrypoint: /opt/backup/entrypoint.sh
+    command: backup
+ 
+  cipher-watch-monitor:
+    build:
+      context: ./monitor-image
+      dockerfile: Dockerfile
+    image: coderv1304/cipher-watch-monitor:2.0.0
+    container_name: cipher-watch-monitor
+    environment:
+      CPU_THRESHOLD: 80
+      MEM_THRESHOLD: 85
+      DISK_THRESHOLD: 90
+      TZ: Asia/Kolkata
+    volumes:
+      - ./logs/monitor:/var/log/monitor:rw
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+        reservations:
+          cpus: '0.25'
+          memory: 128M
+    restart: on-failure:5
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /run
+    networks:
+      - cipher-watch-network
+    entrypoint: /opt/monitor/entrypoint.sh
+    command: monitor
+ 
+networks:
+  cipher-watch-network:
+    driver: bridge
+

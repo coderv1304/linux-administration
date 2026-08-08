@@ -1,0 +1,12 @@
+.git
+*.md
+.vscode
+.idea
+*.swp
+tests/
+.env*
+*.log
+backups/
+*.bak
+.github/
+.pytest_cache

@@ -1,0 +1,238 @@
+[2026-08-08 08:41:59] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:41:59] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:41:59] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:00] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:00] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:00] [INFO ] 
+[2026-08-08 08:42:00] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:00] [INFO ] 
+[2026-08-08 08:42:00] [INFO ] Checking dependencies...
+[2026-08-08 08:42:00] [DEBUG]   ✓ bash
+[2026-08-08 08:42:00] [DEBUG]   ✓ tar
+[2026-08-08 08:42:00] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:00] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:00] [DEBUG]   ✓ find
+[2026-08-08 08:42:00] [DEBUG]   ✓ sed
+[2026-08-08 08:42:00] [DEBUG]   ✓ awk
+[2026-08-08 08:42:00] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:00] [INFO ] 
+[2026-08-08 08:42:00] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedSm35Sk: Read-only file system
+[2026-08-08 08:42:02] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:02] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:42:02] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:02] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:02] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:02] [INFO ] 
+[2026-08-08 08:42:02] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:02] [INFO ] 
+[2026-08-08 08:42:02] [INFO ] Checking dependencies...
+[2026-08-08 08:42:02] [DEBUG]   ✓ bash
+[2026-08-08 08:42:02] [DEBUG]   ✓ tar
+[2026-08-08 08:42:02] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:02] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:02] [DEBUG]   ✓ find
+[2026-08-08 08:42:02] [DEBUG]   ✓ sed
+[2026-08-08 08:42:02] [DEBUG]   ✓ awk
+[2026-08-08 08:42:02] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:02] [INFO ] 
+[2026-08-08 08:42:02] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedvHcIPJ: Read-only file system
+[2026-08-08 08:42:04] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:04] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:42:04] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:04] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:04] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:04] [INFO ] 
+[2026-08-08 08:42:04] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:04] [INFO ] 
+[2026-08-08 08:42:04] [INFO ] Checking dependencies...
+[2026-08-08 08:42:04] [DEBUG]   ✓ bash
+[2026-08-08 08:42:04] [DEBUG]   ✓ tar
+[2026-08-08 08:42:04] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:04] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:04] [DEBUG]   ✓ find
+[2026-08-08 08:42:04] [DEBUG]   ✓ sed
+[2026-08-08 08:42:04] [DEBUG]   ✓ awk
+[2026-08-08 08:42:04] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:04] [INFO ] 
+[2026-08-08 08:42:04] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedZnbQZp: Read-only file system
+[2026-08-08 08:42:06] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:06] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:42:06] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:06] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:06] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:06] [INFO ] 
+[2026-08-08 08:42:06] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:06] [INFO ] 
+[2026-08-08 08:42:06] [INFO ] Checking dependencies...
+[2026-08-08 08:42:06] [DEBUG]   ✓ bash
+[2026-08-08 08:42:06] [DEBUG]   ✓ tar
+[2026-08-08 08:42:06] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:06] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:06] [DEBUG]   ✓ find
+[2026-08-08 08:42:06] [DEBUG]   ✓ sed
+[2026-08-08 08:42:06] [DEBUG]   ✓ awk
+[2026-08-08 08:42:06] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:06] [INFO ] 
+[2026-08-08 08:42:06] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedp6Zg70: Read-only file system
+[2026-08-08 08:42:08] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:08] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:42:08] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:08] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:08] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:08] [INFO ] 
+[2026-08-08 08:42:08] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:08] [INFO ] 
+[2026-08-08 08:42:08] [INFO ] Checking dependencies...
+[2026-08-08 08:42:08] [DEBUG]   ✓ bash
+[2026-08-08 08:42:08] [DEBUG]   ✓ tar
+[2026-08-08 08:42:08] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:08] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:08] [DEBUG]   ✓ find
+[2026-08-08 08:42:08] [DEBUG]   ✓ sed
+[2026-08-08 08:42:08] [DEBUG]   ✓ awk
+[2026-08-08 08:42:08] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:08] [INFO ] 
+[2026-08-08 08:42:08] [INFO ] Setting up configuration...
+[2026-08-08 08:42:11] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:11] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:42:11] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:42:11] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:42:11] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:42:11] [INFO ] 
+[2026-08-08 08:42:11] [INFO ] Environment initialized ✓
+[2026-08-08 08:42:11] [INFO ] 
+[2026-08-08 08:42:11] [INFO ] Checking dependencies...
+[2026-08-08 08:42:11] [DEBUG]   ✓ bash
+[2026-08-08 08:42:11] [DEBUG]   ✓ tar
+[2026-08-08 08:42:11] [DEBUG]   ✓ gzip
+[2026-08-08 08:42:11] [DEBUG]   ✓ openssl
+[2026-08-08 08:42:11] [DEBUG]   ✓ find
+[2026-08-08 08:42:11] [DEBUG]   ✓ sed
+[2026-08-08 08:42:11] [DEBUG]   ✓ awk
+[2026-08-08 08:42:11] [INFO ] All dependencies available ✓
+[2026-08-08 08:42:11] [INFO ] 
+[2026-08-08 08:42:11] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedeawTbJ: Read-only file system
+[2026-08-08 08:45:15] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:15] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:15] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:15] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:15] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:15] [INFO ] 
+[2026-08-08 08:45:15] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:15] [INFO ] 
+[2026-08-08 08:45:15] [INFO ] Checking dependencies...
+[2026-08-08 08:45:15] [DEBUG]   ✓ bash
+[2026-08-08 08:45:15] [DEBUG]   ✓ tar
+[2026-08-08 08:45:15] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:15] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:15] [DEBUG]   ✓ find
+[2026-08-08 08:45:15] [DEBUG]   ✓ sed
+[2026-08-08 08:45:15] [DEBUG]   ✓ awk
+[2026-08-08 08:45:15] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:15] [INFO ] 
+[2026-08-08 08:45:15] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedapObjf: Read-only file system
+[2026-08-08 08:45:18] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:18] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:18] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:18] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:18] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:18] [INFO ] 
+[2026-08-08 08:45:18] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:18] [INFO ] 
+[2026-08-08 08:45:18] [INFO ] Checking dependencies...
+[2026-08-08 08:45:18] [DEBUG]   ✓ bash
+[2026-08-08 08:45:18] [DEBUG]   ✓ tar
+[2026-08-08 08:45:18] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:18] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:18] [DEBUG]   ✓ find
+[2026-08-08 08:45:18] [DEBUG]   ✓ sed
+[2026-08-08 08:45:18] [DEBUG]   ✓ awk
+[2026-08-08 08:45:18] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:18] [INFO ] 
+[2026-08-08 08:45:18] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedS99XRg: Read-only file system
+[2026-08-08 08:45:20] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:20] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:20] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:20] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:20] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:20] [INFO ] 
+[2026-08-08 08:45:20] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:20] [INFO ] 
+[2026-08-08 08:45:20] [INFO ] Checking dependencies...
+[2026-08-08 08:45:20] [DEBUG]   ✓ bash
+[2026-08-08 08:45:20] [DEBUG]   ✓ tar
+[2026-08-08 08:45:20] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:20] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:20] [DEBUG]   ✓ find
+[2026-08-08 08:45:20] [DEBUG]   ✓ sed
+[2026-08-08 08:45:20] [DEBUG]   ✓ awk
+[2026-08-08 08:45:20] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:20] [INFO ] 
+[2026-08-08 08:45:20] [INFO ] Setting up configuration...
+[2026-08-08 08:45:23] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:23] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:23] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:24] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:24] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:24] [INFO ] 
+[2026-08-08 08:45:24] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:24] [INFO ] 
+[2026-08-08 08:45:24] [INFO ] Checking dependencies...
+[2026-08-08 08:45:24] [DEBUG]   ✓ bash
+[2026-08-08 08:45:24] [DEBUG]   ✓ tar
+[2026-08-08 08:45:24] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:24] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:24] [DEBUG]   ✓ find
+[2026-08-08 08:45:24] [DEBUG]   ✓ sed
+[2026-08-08 08:45:24] [DEBUG]   ✓ awk
+[2026-08-08 08:45:24] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:24] [INFO ] 
+[2026-08-08 08:45:24] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedtB0Bvn: Read-only file system
+[2026-08-08 08:45:25] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:25] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:25] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:25] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:25] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:25] [INFO ] 
+[2026-08-08 08:45:25] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:25] [INFO ] 
+[2026-08-08 08:45:25] [INFO ] Checking dependencies...
+[2026-08-08 08:45:25] [DEBUG]   ✓ bash
+[2026-08-08 08:45:25] [DEBUG]   ✓ tar
+[2026-08-08 08:45:25] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:25] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:25] [DEBUG]   ✓ find
+[2026-08-08 08:45:25] [DEBUG]   ✓ sed
+[2026-08-08 08:45:25] [DEBUG]   ✓ awk
+[2026-08-08 08:45:25] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:25] [INFO ] 
+[2026-08-08 08:45:25] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sedwx3coM: Read-only file system
+[2026-08-08 08:45:28] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:28] [INFO ] Initializing Cipher-Watch Backup Container v2.0.0
+[2026-08-08 08:45:28] [INFO ] ═══════════════════════════════════════════════════════════════
+[2026-08-08 08:45:28] [INFO ] User: backupapp (UID: 1000)
+[2026-08-08 08:45:28] [INFO ] Hostname: d61f5bfdf52b
+[2026-08-08 08:45:28] [INFO ] 
+[2026-08-08 08:45:28] [INFO ] Environment initialized ✓
+[2026-08-08 08:45:28] [INFO ] 
+[2026-08-08 08:45:28] [INFO ] Checking dependencies...
+[2026-08-08 08:45:28] [DEBUG]   ✓ bash
+[2026-08-08 08:45:28] [DEBUG]   ✓ tar
+[2026-08-08 08:45:28] [DEBUG]   ✓ gzip
+[2026-08-08 08:45:28] [DEBUG]   ✓ openssl
+[2026-08-08 08:45:28] [DEBUG]   ✓ find
+[2026-08-08 08:45:28] [DEBUG]   ✓ sed
+[2026-08-08 08:45:28] [DEBUG]   ✓ awk
+[2026-08-08 08:45:28] [INFO ] All dependencies available ✓
+[2026-08-08 08:45:28] [INFO ] 
+[2026-08-08 08:45:28] [INFO ] Setting up configuration...
+sed: couldn't open temporary file /opt/backup/config/sed1EO5ly: Read-only file system
