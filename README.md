@@ -80,7 +80,7 @@ A collection of **5 Bash scripts** plus a **systemd service definition**, design
 
 The second phase of the project takes the backup and monitoring logic and re-implements it as two independent, hardened Docker containers, orchestrated together with Docker Compose.
 
-
+```
 project-2-docker/
 ├── backup-image/
 │   ├── Dockerfile            # Multi-stage build, runs as non-root (UID 1000)
@@ -95,7 +95,7 @@ project-2-docker/
 ├── docker-compose.yml        # Multi-container orchestration
 ├── Makefile                  # Build/run/clean shortcuts
 └── .env.example               # Environment variable template
-
+```
 
 ### Features
 
